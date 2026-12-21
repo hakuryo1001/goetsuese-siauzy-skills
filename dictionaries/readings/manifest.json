@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-10-08T09:35:28.610Z",
+  "source": "cjangcjengh-chinese-dialect-lexicons",
+  "lexicons": [
+    {
+      "file": "CZ-changzhou.json",
+      "code": "CZ",
+      "name": "常州",
+      "unique_headwords": 5738,
+      "record_count": 5738
+    },
+    {
+      "file": "NB-cixi.json",
+      "code": "NB",
+      "name": "慈溪",
+      "unique_headwords": 5324,
+      "record_count": 5324
+    },
+    {
+      "file": "HZ-fuyang.json",
+      "code": "HZ",
+      "name": "富陽",
+      "unique_headwords": 4676,
+      "record_count": 4676
+    },
+    {
+      "file": "HZ-hangzhou.json",
+      "code": "HZ",
+      "name": "杭州",
+      "unique_headwords": 15288,
+      "record_count": 15288
+    },
+    {
+      "file": "SH-jiading.json",
+      "code": "SH",
+      "name": "嘉定",
+      "unique_headwords": 6829,
+      "record_count": 6829
+    },
+    {
+      "file": "JX-jiashan.json",
+      "code": "JX",
+      "name": "嘉善",
+      "unique_headwords": 4450,
+      "record_count": 4450
+    },
+    {
+      "file": "CZ-jingjiang.json",
+      "code": "CZ",
+      "name": "靖江",
+      "unique_headwords": 4641,
+      "record_count": 4641
+    },
+    {
+      "file": "HZ-linping.json",
+      "code": "HZ",
+      "name": "臨平",
+      "unique_headwords": 4220,
+      "record_count": 4220
+    },
+    {
+      "file": "NB-ningbo.json",
+      "code": "NB",
+      "name": "寧波",
+      "unique_headwords": 124493,
+      "record_count": 124494
+    },
+    {
+      "file": "JX-pinghu.json",
+      "code": "JX",
+      "name": "平湖",
+      "unique_headwords": 4181,
+      "record_count": 4181
+    },
+    {
+      "file": "NB-ruao.json",
+      "code": "NB",
+      "name": "儒嶴",
+      "unique_headwords": 3156,
+      "record_count": 3156
+    },
+    {
+      "file": "SM-sanmen.json",
+      "code": "SM",
+      "name": "三門",
+      "unique_headwords": 4551,
+      "record_count": 4551
+    },
+    {
+      "file": "SX-shaoxing.json",
+      "code": "SX",
+      "name": "紹興",
+      "unique_headwords": 6551,
+      "record_count": 6551
+    },
+    {
+      "file": "SC-suichang.json",
+      "code": "SC",
+      "name": "遂昌",
+      "unique_headwords": 4509,
+      "record_count": 4509
+    },
+    {
+      "file": "SZ-suzhou.json",
+      "code": "SZ",
+      "name": "蘇州",
+      "unique_headwords": 20227,
+      "record_count": 20227
+    },
+    {
+      "file": "TT-tiantai.json",
+      "code": "TT",
+      "name": "天台",
+      "unique_headwords": 6887,
+      "record_count": 6887
+    },
+    {
+      "file": "JX-tongxiang.json",
+      "code": "JX",
+      "name": "桐鄉",
+      "unique_headwords": 8920,
+      "record_count": 8920
+    },
+    {
+      "file": "WZ-wenzhou.json",
+      "code": "WZ",
+      "name": "溫州",
+      "unique_headwords": 5345,
+      "record_count": 5345
+    },
+    {
+      "file": "WX-wuxi.json",
+      "code": "WX",
+      "name": "無錫",
+      "unique_headwords": 13513,
+      "record_count": 13513
+    },
+    {
+      "file": "HZ-xiaoshan.json",
+      "code": "HZ",
+      "name": "蕭山",
+      "unique_headwords": 4807,
+      "record_count": 4807
+    },
+    {
+      "file": "XS-xiashi.json",
+      "code": "XS",
+      "name": "硤石",
+      "unique_headwords": 2427,
+      "record_count": 2427
+    },
+    {
+      "file": "YX-yixing.json",
+      "code": "YX",
+      "name": "宜興",
+      "unique_headwords": 7762,
+      "record_count": 7762
+    },
+    {
+      "file": "JH-youbu.json",
+      "code": "JH",
+      "name": "游埠",
+      "unique_headwords": 4558,
+      "record_count": 4558
+    },
+    {
+      "file": "SH-zaonhe.json",
+      "code": "SH",
+      "name": "上海",
+      "unique_headwords": 156674,
+      "record_count": 156674
+    },
+    {
+      "file": "SH-zhenru.json",
+      "code": "SH",
+      "name": "真如",
+      "unique_headwords": 3473,
+      "record_count": 3473
+    }
+  ]
+}
